@@ -109,7 +109,7 @@ npm run preview      # 빌드 산출물 로컬 서빙 (http://localhost:4173/spl
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | 최종 아키텍처 — 순수 함수형 룰 엔진, 타입/API 시그니처, UI 구조, 테스트 전략 |
 | [docs/AI_DESIGN.md](docs/AI_DESIGN.md) | AI 설계 — 난이도 3단계, 평가함수, MCTS, Web Worker 통합, 자가대전 정책 |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | 마일스톤 M0~M8, 각각의 완료 기준(DoD) |
-| [docs/STRATEGY_LAB.md](docs/STRATEGY_LAB.md) | 전략 실험실 — 대량 대국 리그 사용법, 2인전과 4인전 실험 결과, 사람용 턴 판단표 |
+| [docs/STRATEGY_LAB.md](docs/STRATEGY_LAB.md) | 전략 실험실. 대량 대국 리그 사용법, 2인전과 4인전 실험 결과, 사람용 턴 판단표 |
 | [docs/rules-mapping.md](docs/rules-mapping.md) | **자동 생성물** — 룰 §조항 ↔ 테스트 대응표 (수동 편집 금지) |
 | [data/cards.json](data/cards.json) | 검증된 카드 데이터 — 개발 카드 90장 + 귀족 10장 |
 

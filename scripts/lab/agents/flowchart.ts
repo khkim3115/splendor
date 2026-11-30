@@ -312,7 +312,7 @@ export function flowChoose(s: GameState, me: number, w: FlowParams): Action {
   }
   if (bestBuy) return bestBuy
 
-  // (선택) 노리고 하는 예약 — 기본값 reserveUntil 0으로 꺼짐 (검증상 손해)
+  // (선택) 노리고 하는 예약. 기본값 reserveUntil 0으로 꺼짐 (검증상 손해)
   const myTurn = Math.floor(s.turn / n) + 1
   if (canReserve && p.reserved.length < w.reserveMax && myTurn <= w.reserveUntil && s.supply.gold > 0 && tokenTotal(p.tokens) <= 9) {
     let best: Action | null = null
